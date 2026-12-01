@@ -14,11 +14,11 @@ x install smartmontools
 
 ## Code insight
 
-Total: **81,491** lines of code across **130** files in the top 5 languages.
+Total: **81,490** lines of code across **130** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 42,864 | 5,338 | 5,868 | 44 |
+| Cpp | 42,863 | 5,337 | 5,867 | 44 |
 | CHeader | 15,451 | 4,552 | 2,146 | 54 |
 | C | 8,802 | 1,492 | 1,027 | 8 |
 | Autoconf | 7,697 | 398 | 303 | 16 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `RELEASE_7_5` (2025-05-12)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,513 · **Forks**: 311 · **Open issues**: 428 · **Contributors**: 92
+- **Stars**: 1,514 · **Forks**: 311 · **Open issues**: 429 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 22 · **Closed issues**: 357 · **Open issues**: 71 · **Commits**: 6303
+- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 21 · **Closed issues**: 357 · **Open issues**: 72 · **Commits**: 6304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 7 | 7 | 6 | 7 | 46 |
-| last60d | 2026-10-01 | 0 | 17 | 14 | 11 | 10 | 68 |
-| 90d | 2026-09-01 | 0 | 20 | 16 | 20 | 13 | 83 |
-| last180d | 2026-06-03 | 0 | 31 | 16 | 37 | 18 | 205 |
-| 360d | 2025-12-05 | 0 | 63 | 17 | 109 | 36 | 339 |
-| last720d | 2024-12-10 | 1 | 115 | 17 | 176 | 44 | 719 |
+| 30d | 2026-11-01 | 0 | 7 | 6 | 6 | 8 | 47 |
+| last60d | 2026-10-02 | 0 | 17 | 13 | 11 | 10 | 69 |
+| 90d | 2026-09-02 | 0 | 20 | 14 | 19 | 14 | 84 |
+| last180d | 2026-06-04 | 0 | 31 | 15 | 37 | 19 | 206 |
+| 360d | 2025-12-06 | 0 | 63 | 16 | 109 | 37 | 340 |
+| last720d | 2024-12-11 | 1 | 115 | 16 | 176 | 45 | 718 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:22:15Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:18:08Z._

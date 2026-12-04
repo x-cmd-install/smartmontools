@@ -14,7 +14,7 @@ x install smartmontools
 
 ## Code insight
 
-Total: **81,345** lines of code across **130** files in the top 5 languages.
+Total: **81,340** lines of code across **130** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `RELEASE_7_5` (2025-05-12)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,518 · **Forks**: 311 · **Open issues**: 429 · **Contributors**: 92
+- **Stars**: 1,521 · **Forks**: 311 · **Open issues**: 430 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 21 · **Closed issues**: 357 · **Open issues**: 72 · **Commits**: 6306
+- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 21 · **Closed issues**: 357 · **Open issues**: 73 · **Commits**: 6309
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 7 | 6 | 6 | 7 | 49 |
-| last60d | 2026-10-03 | 0 | 17 | 13 | 11 | 10 | 71 |
-| 90d | 2026-09-03 | 0 | 20 | 13 | 18 | 14 | 86 |
-| last180d | 2026-06-05 | 0 | 31 | 15 | 37 | 19 | 208 |
-| 360d | 2025-12-07 | 0 | 63 | 16 | 108 | 37 | 342 |
-| last720d | 2024-12-12 | 1 | 115 | 16 | 176 | 45 | 720 |
+| 30d | 2026-11-04 | 0 | 7 | 5 | 6 | 7 | 52 |
+| last60d | 2026-10-05 | 0 | 17 | 12 | 10 | 11 | 74 |
+| 90d | 2026-09-05 | 0 | 20 | 13 | 16 | 15 | 89 |
+| last180d | 2026-06-07 | 0 | 31 | 15 | 37 | 20 | 211 |
+| 360d | 2025-12-09 | 0 | 63 | 16 | 107 | 38 | 345 |
+| last720d | 2024-12-14 | 1 | 115 | 16 | 176 | 46 | 723 |
 
 ## Release assets
 
@@ -81,7 +81,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **225** distros on [repology.org](https://repology.org/project/smartmontools). **103** are ✅ on the latest upstream release, **109** are ⚠️ on an older version.
+Reported by **225** distros on [repology.org](https://repology.org/project/smartmontools). **104** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -107,4 +107,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T20:58:46Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:37:38Z._

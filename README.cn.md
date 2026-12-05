@@ -48,7 +48,7 @@ x install smartmontools
 
 ## 流行度
 
-- **Star**: 1,521 · **Fork**: 311 · **开放 issue**: 430 · **贡献者**: 92
+- **Star**: 1,521 · **Fork**: 310 · **开放 issue**: 430 · **贡献者**: 92
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install smartmontools
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 7 | 5 | 6 | 7 | 52 |
-| last60d | 2026-10-05 | 0 | 17 | 12 | 10 | 11 | 74 |
-| 90d | 2026-09-05 | 0 | 20 | 13 | 16 | 15 | 89 |
-| last180d | 2026-06-07 | 0 | 31 | 15 | 37 | 20 | 211 |
-| 360d | 2025-12-09 | 0 | 63 | 16 | 107 | 38 | 345 |
-| last720d | 2024-12-14 | 1 | 115 | 16 | 176 | 46 | 723 |
+| 30d | 2026-11-05 | 0 | 7 | 5 | 6 | 7 | 52 |
+| last60d | 2026-10-06 | 0 | 17 | 11 | 9 | 11 | 74 |
+| 90d | 2026-09-06 | 0 | 20 | 13 | 16 | 15 | 89 |
+| last180d | 2026-06-08 | 0 | 31 | 15 | 37 | 20 | 211 |
+| 360d | 2025-12-10 | 0 | 63 | 16 | 107 | 38 | 345 |
+| last720d | 2024-12-15 | 1 | 115 | 16 | 176 | 46 | 723 |
 
 ## Release 资产
 
@@ -79,25 +79,6 @@ x install smartmontools
 | [smartmontools-7.5.win32-setup.exe.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.asc) | 833 B | `native/win/x64` |
 | [smartmontools-7.5.win32-setup.exe.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.md5) | 68 B | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/smartmontools) 上共有 **225** 个发行版报告此项目。**104** 个 ✅ 已是最新上游版本，**108** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `7.5` | ✅ latest |
-| Debian 14 | `7.5` | ✅ latest |
-| Debian 13 | `7.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `7.4` | ⚠️ outdated |
-| Arch | `7.5` | ✅ latest |
-| Homebrew | `7.5` | ✅ latest |
-| Fedora rawhide | `7.5` | ✅ latest |
-| Nix unstable | `7.5` | ✅ latest |
-| Void | `7.5` | ✅ latest |
-| Alpine edge | `7.5` | ✅ latest |
-| openSUSE Tumbleweed | `7.5` | ✅ latest |
-
 ## 改进这些数据
 
 smartmontools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `smartmontools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +88,4 @@ smartmontools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T00:37:39Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T06:58:19Z._

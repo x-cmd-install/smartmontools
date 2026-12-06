@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,521 · **Forks**: 310 · **Open issues**: 430 · **Contributors**: 92
+- **Stars**: 1,524 · **Forks**: 310 · **Open issues**: 430 · **Contributors**: 92
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 7 | 5 | 6 | 7 | 52 |
-| last60d | 2026-10-06 | 0 | 17 | 11 | 9 | 11 | 74 |
-| 90d | 2026-09-06 | 0 | 20 | 13 | 16 | 15 | 89 |
-| last180d | 2026-06-08 | 0 | 31 | 15 | 37 | 20 | 211 |
-| 360d | 2025-12-10 | 0 | 63 | 16 | 107 | 38 | 345 |
-| last720d | 2024-12-15 | 1 | 115 | 16 | 176 | 46 | 723 |
+| 30d | 2026-11-06 | 0 | 7 | 5 | 5 | 7 | 52 |
+| last60d | 2026-10-07 | 0 | 16 | 11 | 9 | 11 | 74 |
+| 90d | 2026-09-07 | 0 | 20 | 13 | 16 | 15 | 89 |
+| last180d | 2026-06-09 | 0 | 31 | 15 | 37 | 19 | 211 |
+| 360d | 2025-12-11 | 0 | 63 | 16 | 107 | 38 | 345 |
+| last720d | 2024-12-16 | 1 | 115 | 16 | 176 | 46 | 723 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T06:58:18Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:48:20Z._

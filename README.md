@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,545 · **Forks**: 312 · **Open issues**: 434 · **Contributors**: 93
+- **Stars**: 1,548 · **Forks**: 312 · **Open issues**: 435 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 21 · **Closed issues**: 358 · **Open issues**: 76 · **Commits**: 6316
+- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 21 · **Closed issues**: 359 · **Open issues**: 76 · **Commits**: 6316
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 6 | 4 | 4 | 8 | 44 |
-| last60d | 2026-10-15 | 0 | 13 | 10 | 8 | 14 | 72 |
-| 90d | 2026-09-15 | 0 | 20 | 13 | 15 | 17 | 85 |
-| last180d | 2026-06-17 | 0 | 30 | 15 | 37 | 21 | 214 |
-| 360d | 2025-12-19 | 0 | 55 | 16 | 98 | 39 | 335 |
-| last720d | 2024-12-24 | 1 | 115 | 16 | 176 | 49 | 730 |
+| 30d | 2026-11-15 | 0 | 6 | 4 | 5 | 8 | 44 |
+| last60d | 2026-10-16 | 0 | 13 | 10 | 9 | 14 | 72 |
+| 90d | 2026-09-16 | 0 | 20 | 13 | 15 | 17 | 85 |
+| last180d | 2026-06-18 | 0 | 28 | 15 | 38 | 21 | 214 |
+| 360d | 2025-12-20 | 0 | 55 | 16 | 99 | 39 | 335 |
+| last720d | 2024-12-25 | 1 | 115 | 16 | 177 | 49 | 730 |
 
 ## Release assets
 
@@ -79,25 +79,6 @@ Lowest-scoring checks:
 | [smartmontools-7.5.win32-setup.exe.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.asc) | 833 B | `native/win/x64` |
 | [smartmontools-7.5.win32-setup.exe.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.md5) | 68 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **229** distros on [repology.org](https://repology.org/project/smartmontools). **108** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `7.5` | ✅ latest |
-| Debian 14 | `7.5` | ✅ latest |
-| Debian 13 | `7.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `7.4` | ⚠️ outdated |
-| Arch | `7.5` | ✅ latest |
-| Homebrew | `7.5` | ✅ latest |
-| Fedora rawhide | `7.5` | ✅ latest |
-| Nix unstable | `7.5` | ✅ latest |
-| Void | `7.5` | ✅ latest |
-| Alpine edge | `7.5` | ✅ latest |
-| openSUSE Tumbleweed | `7.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for smartmontools lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `smartmontools` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:22:02Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:07:34Z._

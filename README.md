@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,554 · **Forks**: 314 · **Open issues**: 435 · **Contributors**: 93
+- **Stars**: 1,557 · **Forks**: 314 · **Open issues**: 435 · **Contributors**: 93
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 6 | 6 | 4 | 8 | 44 |
-| last60d | 2026-10-18 | 0 | 13 | 12 | 9 | 14 | 72 |
-| 90d | 2026-09-18 | 0 | 20 | 15 | 14 | 16 | 85 |
-| last180d | 2026-06-20 | 0 | 28 | 17 | 38 | 21 | 214 |
-| 360d | 2025-12-22 | 0 | 55 | 18 | 98 | 39 | 335 |
-| last720d | 2024-12-27 | 1 | 115 | 18 | 177 | 49 | 730 |
+| 30d | 2026-11-18 | 0 | 6 | 6 | 3 | 8 | 44 |
+| last60d | 2026-10-19 | 0 | 13 | 12 | 9 | 14 | 72 |
+| 90d | 2026-09-19 | 0 | 20 | 15 | 14 | 16 | 85 |
+| last180d | 2026-06-21 | 0 | 27 | 17 | 38 | 21 | 214 |
+| 360d | 2025-12-23 | 0 | 54 | 18 | 97 | 39 | 335 |
+| last720d | 2024-12-28 | 1 | 115 | 18 | 177 | 49 | 730 |
 
 ## Release assets
 
@@ -79,25 +79,6 @@ Lowest-scoring checks:
 | [smartmontools-7.5.win32-setup.exe.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.asc) | 833 B | `native/win/x64` |
 | [smartmontools-7.5.win32-setup.exe.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.md5) | 68 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **229** distros on [repology.org](https://repology.org/project/smartmontools). **108** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `7.5` | ✅ latest |
-| Debian 14 | `7.5` | ✅ latest |
-| Debian 13 | `7.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `7.4` | ⚠️ outdated |
-| Arch | `7.5` | ✅ latest |
-| Homebrew | `7.5` | ✅ latest |
-| Fedora rawhide | `7.5` | ✅ latest |
-| Nix unstable | `7.5` | ✅ latest |
-| Void | `7.5` | ✅ latest |
-| Alpine edge | `7.5` | ✅ latest |
-| openSUSE Tumbleweed | `7.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for smartmontools lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `smartmontools` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:19:15Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:45:33Z._

@@ -14,11 +14,11 @@ x install smartmontools
 
 ## Code insight
 
-Total: **81,469** lines of code across **131** files in the top 5 languages.
+Total: **81,467** lines of code across **131** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 42,964 | 5,320 | 5,883 | 45 |
+| Cpp | 42,962 | 5,328 | 5,886 | 45 |
 | CHeader | 15,473 | 4,571 | 2,158 | 54 |
 | C | 8,802 | 1,492 | 1,027 | 8 |
 | Autoconf | 7,697 | 398 | 303 | 16 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `RELEASE_7_5` (2025-05-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-21
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,563 · **Forks**: 315 · **Open issues**: 435 · **Contributors**: 93
+- **Stars**: 1,566 · **Forks**: 316 · **Open issues**: 436 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 115 · **Open PRs**: 23 · **Closed issues**: 359 · **Open issues**: 76 · **Commits**: 6316
+- **Releases**: 10 · **Merged PRs**: 116 · **Open PRs**: 22 · **Closed issues**: 362 · **Open issues**: 74 · **Commits**: 6317
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 5 | 6 | 1 | 8 | 39 |
-| last60d | 2026-10-22 | 0 | 11 | 11 | 8 | 14 | 64 |
-| 90d | 2026-09-22 | 0 | 19 | 15 | 14 | 16 | 83 |
-| last180d | 2026-06-24 | 0 | 27 | 17 | 35 | 21 | 202 |
-| 360d | 2025-12-26 | 0 | 53 | 18 | 97 | 38 | 319 |
-| last720d | 2024-12-31 | 1 | 115 | 18 | 177 | 49 | 730 |
+| 30d | 2026-11-22 | 0 | 5 | 5 | 4 | 6 | 40 |
+| last60d | 2026-10-23 | 0 | 12 | 10 | 11 | 12 | 65 |
+| 90d | 2026-09-23 | 0 | 20 | 14 | 16 | 14 | 84 |
+| last180d | 2026-06-25 | 0 | 28 | 16 | 38 | 19 | 203 |
+| 360d | 2025-12-27 | 0 | 53 | 17 | 100 | 36 | 320 |
+| last720d | 2025-01-01 | 1 | 116 | 17 | 179 | 47 | 731 |
 
 ## Release assets
 
@@ -79,25 +79,6 @@ Lowest-scoring checks:
 | [smartmontools-7.5.win32-setup.exe.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.asc) | 833 B | `native/win/x64` |
 | [smartmontools-7.5.win32-setup.exe.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.md5) | 68 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **229** distros on [repology.org](https://repology.org/project/smartmontools). **108** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `7.5` | ✅ latest |
-| Debian 14 | `7.5` | ✅ latest |
-| Debian 13 | `7.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `7.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `7.4` | ⚠️ outdated |
-| Arch | `7.5` | ✅ latest |
-| Homebrew | `7.5` | ✅ latest |
-| Fedora rawhide | `7.5` | ✅ latest |
-| Nix unstable | `7.5` | ✅ latest |
-| Void | `7.5` | ✅ latest |
-| Alpine edge | `7.5` | ✅ latest |
-| openSUSE Tumbleweed | `7.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for smartmontools lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `smartmontools` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T04:52:13Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:07:38Z._

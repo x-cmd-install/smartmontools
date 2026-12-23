@@ -14,14 +14,14 @@ x install smartmontools
 
 ## 代码洞察
 
-合计: **81,467** 行代码（覆盖前 5 种语言、共 **131** 个文件）。
+合计: **81,468** 行代码（覆盖前 5 种语言、共 **131** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 42,962 | 5,328 | 5,886 | 45 |
+| Cpp | 42,968 | 5,331 | 5,889 | 45 |
 | CHeader | 15,473 | 4,571 | 2,158 | 54 |
 | C | 8,802 | 1,492 | 1,027 | 8 |
-| Autoconf | 7,697 | 398 | 303 | 16 |
+| Autoconf | 7,691 | 398 | 303 | 16 |
 | VisualStudioProject | 3,946 | 0 | 0 | 8 |
 
 ## OpenSSF Scorecard 评分
@@ -30,7 +30,7 @@ x install smartmontools
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 4/29 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,7 +43,7 @@ x install smartmontools
 ## 发布
 
 - **最新版本**: `RELEASE_7_5` (2025-05-12)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install smartmontools
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 116 · **开放 PR**: 22 · **已关闭 issue**: 362 · **开放 issue**: 74 · **提交数**: 6317
+- **发布数**: 10 · **已合并 PR**: 116 · **开放 PR**: 22 · **已关闭 issue**: 363 · **开放 issue**: 73 · **提交数**: 6323
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 5 | 5 | 4 | 6 | 40 |
-| last60d | 2026-10-23 | 0 | 12 | 10 | 11 | 12 | 65 |
-| 90d | 2026-09-23 | 0 | 20 | 14 | 16 | 14 | 84 |
-| last180d | 2026-06-25 | 0 | 28 | 16 | 38 | 19 | 203 |
-| 360d | 2025-12-27 | 0 | 53 | 17 | 100 | 36 | 320 |
-| last720d | 2025-01-01 | 1 | 116 | 17 | 179 | 47 | 731 |
+| 30d | 2026-11-23 | 0 | 5 | 5 | 5 | 4 | 46 |
+| last60d | 2026-10-24 | 0 | 12 | 10 | 12 | 11 | 71 |
+| 90d | 2026-09-24 | 0 | 20 | 14 | 17 | 13 | 90 |
+| last180d | 2026-06-26 | 0 | 28 | 16 | 39 | 18 | 209 |
+| 360d | 2025-12-28 | 0 | 53 | 17 | 101 | 35 | 326 |
+| last720d | 2025-01-02 | 1 | 116 | 17 | 180 | 46 | 736 |
 
 ## Release 资产
 
@@ -88,4 +88,4 @@ smartmontools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:07:39Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:30:35Z._

@@ -14,14 +14,14 @@ x install smartmontools
 
 ## Code insight
 
-Total: **81,467** lines of code across **131** files in the top 5 languages.
+Total: **81,468** lines of code across **131** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 42,962 | 5,328 | 5,886 | 45 |
+| Cpp | 42,968 | 5,331 | 5,889 | 45 |
 | CHeader | 15,473 | 4,571 | 2,158 | 54 |
 | C | 8,802 | 1,492 | 1,027 | 8 |
-| Autoconf | 7,697 | 398 | 303 | 16 |
+| Autoconf | 7,691 | 398 | 303 | 16 |
 | VisualStudioProject | 3,946 | 0 | 0 | 8 |
 
 ## OpenSSF Scorecard
@@ -30,7 +30,7 @@ Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 4/29 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `RELEASE_7_5` (2025-05-12)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 116 · **Open PRs**: 22 · **Closed issues**: 362 · **Open issues**: 74 · **Commits**: 6317
+- **Releases**: 10 · **Merged PRs**: 116 · **Open PRs**: 22 · **Closed issues**: 363 · **Open issues**: 73 · **Commits**: 6323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 5 | 5 | 4 | 6 | 40 |
-| last60d | 2026-10-23 | 0 | 12 | 10 | 11 | 12 | 65 |
-| 90d | 2026-09-23 | 0 | 20 | 14 | 16 | 14 | 84 |
-| last180d | 2026-06-25 | 0 | 28 | 16 | 38 | 19 | 203 |
-| 360d | 2025-12-27 | 0 | 53 | 17 | 100 | 36 | 320 |
-| last720d | 2025-01-01 | 1 | 116 | 17 | 179 | 47 | 731 |
+| 30d | 2026-11-23 | 0 | 5 | 5 | 5 | 4 | 46 |
+| last60d | 2026-10-24 | 0 | 12 | 10 | 12 | 11 | 71 |
+| 90d | 2026-09-24 | 0 | 20 | 14 | 17 | 13 | 90 |
+| last180d | 2026-06-26 | 0 | 28 | 16 | 39 | 18 | 209 |
+| 360d | 2025-12-28 | 0 | 53 | 17 | 101 | 35 | 326 |
+| last720d | 2025-01-02 | 1 | 116 | 17 | 180 | 46 | 736 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for smartmontools lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:07:38Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:30:34Z._

@@ -14,11 +14,11 @@ x install smartmontools
 
 ## 代码洞察
 
-合计: **81,485** 行代码（覆盖前 5 种语言、共 **131** 个文件）。
+合计: **81,484** 行代码（覆盖前 5 种语言、共 **131** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 42,977 | 5,331 | 5,891 | 45 |
+| Cpp | 42,976 | 5,331 | 5,891 | 45 |
 | CHeader | 15,480 | 4,575 | 2,158 | 54 |
 | C | 8,802 | 1,492 | 1,027 | 8 |
 | Autoconf | 7,692 | 398 | 303 | 16 |
@@ -42,42 +42,41 @@ x install smartmontools
 
 ## 发布
 
-- **最新版本**: `RELEASE_7_5` (2025-05-12)
-- **最近提交**: 2026-12-30
-- **Release 含资产**: 9 个
+- **最新版本**: `v8.0` (2026-12-31)
+- **最近提交**: 2026-12-31
+- **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 1,604 · **Fork**: 317 · **开放 issue**: 438 · **贡献者**: 96
+- **Star**: 1,611 · **Fork**: 317 · **开放 issue**: 438 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 119 · **开放 PR**: 22 · **已关闭 issue**: 368 · **开放 issue**: 70 · **提交数**: 6338
+- **发布数**: 11 · **已合并 PR**: 119 · **开放 PR**: 25 · **已关闭 issue**: 369 · **开放 issue**: 69 · **提交数**: 6344
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 3 | 4 | 7 | 2 | 29 |
-| last60d | 2026-11-01 | 0 | 11 | 9 | 15 | 8 | 82 |
-| 90d | 2026-10-02 | 0 | 21 | 14 | 21 | 9 | 103 |
-| last180d | 2026-07-04 | 0 | 29 | 16 | 41 | 15 | 221 |
-| 360d | 2026-01-05 | 0 | 54 | 17 | 104 | 31 | 333 |
-| last720d | 2025-01-10 | 1 | 119 | 17 | 183 | 43 | 748 |
+| 30d | 2026-12-02 | 1 | 3 | 7 | 6 | 2 | 35 |
+| last60d | 2026-11-02 | 1 | 11 | 12 | 15 | 7 | 88 |
+| 90d | 2026-10-03 | 1 | 21 | 17 | 21 | 9 | 109 |
+| last180d | 2026-07-05 | 1 | 29 | 19 | 41 | 14 | 227 |
+| 360d | 2026-01-06 | 1 | 54 | 20 | 105 | 29 | 339 |
+| last720d | 2025-01-11 | 2 | 119 | 20 | 184 | 42 | 754 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [smartmontools-7.5.dmg](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.dmg) | 1.5 MiB | `other` |
-| [smartmontools-7.5.dmg.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.dmg.asc) | 833 B | `other` |
-| [smartmontools-7.5.dmg.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.dmg.md5) | 56 B | `other` |
-| [smartmontools-7.5.tar.gz](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.tar.gz) | 1.1 MiB | `native/unknown` |
-| [smartmontools-7.5.tar.gz.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.tar.gz.asc) | 833 B | `other` |
-| [smartmontools-7.5.tar.gz.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.tar.gz.md5) | 59 B | `other` |
-| [smartmontools-7.5.win32-setup.exe](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe) | 1.4 MiB | `native/win/x64` |
-| [smartmontools-7.5.win32-setup.exe.asc](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.asc) | 833 B | `native/win/x64` |
-| [smartmontools-7.5.win32-setup.exe.md5](https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe.md5) | 68 B | `native/win/x64` |
+| [smartmontools-8.0.dmg](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.dmg) | 1.9 MiB | `other` |
+| [smartmontools-8.0.sha256](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.sha256) | 487 B | `other` |
+| [smartmontools-8.0.sha256.asc](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.sha256.asc) | 870 B | `other` |
+| [smartmontools-8.0.tar.gz](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.tar.gz) | 1.4 MiB | `native/unknown` |
+| [smartmontools-8.0.tar.gz.asc](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-8.0.tar.gz.asc) | 870 B | `other` |
+| [smartmontools-win32-setup-8.0.exe](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-win32-setup-8.0.exe) | 1.5 MiB | `native/win/x64` |
+| [smartmontools-win32-setup-signed-8.0.exe](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-win32-setup-signed-8.0.exe) | 1.6 MiB | `native/win/x64` |
+| [smartmontools-windows-i686-8.0.zip](https://github.com/smartmontools/smartmontools/releases/download/v8.0/smartmontools-windows-i686-8.0.zip) | 2.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -88,4 +87,4 @@ smartmontools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T05:44:20Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:03:48Z._
